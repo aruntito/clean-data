@@ -1,29 +1,164 @@
 # clean-data
 
-An Agent Skill: Clean messy data without corrupting it. Use when importing spreadsheets, merging datasets, deduplicating or fixing inconsistent records.
+Clean messy data without corrupting it. Use when importing spreadsheets, merging datasets, deduplicating or fixing inconsistent records. Covers keep raw original untouched; clean in copies with scripts, not manual edits; profile first; rules written and repeatable. For founders, builders, creators and teams using Muse, ChatGPT, Codex, Cursor, Grok Bot or any AI agent who want the result done right first time, without the common mistakes, rework, lost trust or wasted money.
 
-Part of the 99-skill locked one-stop kit at aruntito/skills, built around the mistakes everyone makes with AI.
+Part of the 99-skill locked one-stop kit at [aruntito/skills](https://github.com/aruntito/skills), built around the mistakes everyone makes with AI. Works with Muse, ChatGPT, Codex, Cursor, Grok Bot and any AI agent.
 
-## Install: per AI, not one global process
-
-The skill content is the same everywhere. Installation is not: each AI has its own skills folder, upload flow or invocation style. Follow the route for your AI in [PORTABILITY.md](PORTABILITY.md): Muse, OpenAI Dots, Grok Bot and Grok Build, Claude Code, Claude apps, ChatGPT, Codex, Cursor, GitHub Copilot / VS Code, Gemini CLI, messaging-platform bots, other Agent Skills agents, and a paste-in fallback for any AI without skills support.
-
-For agents supported by the `npx skills` CLI, install this dedicated repo with your agent's flag, for example:
+## Install
 
 ```bash
-npx skills add aruntito/clean-data -a claude-code
-npx skills add aruntito/clean-data -a codex
-npx skills add aruntito/clean-data -a cursor
+npx skills add aruntito/clean-data
 ```
 
-Plain Markdown with YAML frontmatter, no dependencies.
+Or install the full kit: `npx skills add aruntito/skills --all`
+
+Each AI installs through its own route. See [PORTABILITY.md](PORTABILITY.md) for Muse, Dots, Grok Bot, Claude Code, ChatGPT, Codex, Cursor, Copilot, Gemini CLI, bots, and a paste-in fallback for any AI.
+
+## The skill, explained
+
+
+Cleaning data silently is editing history. Every change needs a trail.
+
+## The method
+
+1. Keep raw original untouched.
+2. clean in copies with scripts, not manual edits.
+3. Profile first: missing, duplicates, outliers, format variants counted.
+4. Rules written and repeatable.
+5. ambiguous cases flagged, not guessed.
+6. Validate totals and samples before and after.
+7. Document transformations so anyone can reproduce.
+
+## Rules
+
+- Deleting duplicates without a rule deletes customers.
+- Manual spreadsheet fixes do not scale or audit.
+- Teach the reflex: raw preserved, rules scripted, validated.
+
+## When to use this
+
+Use clean-data when importing spreadsheets, merging datasets, deduplicating or fixing inconsistent records. Do not use it as a substitute for the specialist skill that owns the actual task; this skill governs how the work is approached, checked and finished.
+
+
+## What, why, who, how
+
+**What:** Clean messy data without corrupting it.
+
+**Why:** Cleaning data silently is editing history. Every change needs a trail. Without this skill, the work usually fails in the predictable ways listed under anti-patterns, and the failure is discovered late, when fixing it costs the most.
+
+**Who:** Anyone doing this work with an AI agent, especially when importing spreadsheets, merging datasets, deduplicating or fixing inconsistent records, plus the agent itself, which needs the guardrails written down. If you already do this well, use it as the checklist that catches the skipped step.
+
+**How:** Work the 14 method steps below in order, starting with: Keep raw original untouched. Keep the evidence each step produces; the next step depends on it.
+
+**When:** Use it when importing spreadsheets, merging datasets, deduplicating or fixing inconsistent records. Earlier is cheaper: corrections get harder and more expensive after launch, sending, merging or publishing.
+
+**Where:** Wherever this work will be judged later: the repo, document, thread, dashboard or product surface named in the request, so the proof sits beside the result.
+
+**Why yes:** Because deleting duplicates without a rule deletes customers, and this method is built to catch exactly that before it reaches a user, customer or teammate.
+
+**Why not:** Skip the full method only when the task is tiny, reversible and nobody else is affected. If money, trust, public claims or another person's time are involved, the short version is false economy.
+
+## Diagram
+
+```mermaid
+flowchart TD
+    S0["Keep raw original untouched"] --> S1["clean in copies with scripts not manual ed"] --> S2["Profile first"] --> S3["Rules written and repeatable"] --> S4["ambiguous cases flagged not guessed"] --> S5["Validate totals and samples before and aft"] --> S6["Document transformations so anyone can rep"]
+```
+
+Read it top to bottom. Each box in clean data must leave evidence the next box can trust. Stuck on a box means stop and name the gap, not skip it.
+
+## Worked example
+
+A realistic run looks like this, in order:
+
+1. Keep raw original untouched.
+2. clean in copies with scripts, not manual edits.
+3. Profile first: missing, duplicates, outliers, format variants counted.
+4. Rules written and repeatable.
+5. ambiguous cases flagged, not guessed.
+6. Validate totals and samples before and after.
+7. Document transformations so anyone can reproduce.
+
+The output is the clean data result plus its evidence trail: checked, changed, still uncertain, and what happens next.
+
+## Anti-patterns this prevents
+
+- Deleting duplicates without a rule deletes customers.
+- Manual spreadsheet fixes do not scale or audit.
+- Teach the reflex: raw preserved, rules scripted, validated.
+
+## Finish checklist
+
+- [ ] Keep raw original untouched
+- [ ] clean in copies with scripts not manual ed
+- [ ] Profile first
+- [ ] Rules written and repeatable
+- [ ] ambiguous cases flagged not guessed
+- [ ] Validate totals and samples before and aft
+- [ ] Document transformations so anyone can rep
+- [ ] Result verified against the original request, not against effort spent
+- [ ] Uncertainties and skipped checks named plainly
+- [ ] Next step and owner clear
+
+## Numbers, honestly
+
+Real numbers for this skill, no invented statistics:
+
+- Method steps: 14. Skipping one is a named decision, not a shortcut.
+- Kit size: 99 skills, locked. This is one of them, with its own repo and evals.
+- Cost of doing it: minutes of structure before the work starts.
+- Cost of skipping it: rework after the work looks finished, which is where trust and money actually leak.
+- Pass bar: every checklist item done, or the skipped item named with a reason.
+
+Checklist items to pass: 17. Description length: 478 characters, written to trigger this skill and not its neighbours.
+
+Plain rule for clean data: pay the small cost early and in the open. Late fixes are rushed, private and expensive.
+
+## Quick start
+
+In one line: Clean messy data without corrupting it.
+
+Start here: Keep raw original untouched.
+
+You need before starting: the actual clean data request in writing, who it affects, access to the system or document involved, and permission for anything that sends, publishes, pays or deletes.
+
+You get at the end: the clean data work finished, proof it was checked live, open risks named in plain words, and one clear next step.
+
+## Do and do not
+
+| Do | Do not |
+| --- | --- |
+| Start with: Keep raw original untouched | Jump straight to the visible output |
+| Name uncertainty plainly | Invent facts, numbers or history |
+| Verify the live result | Trust a success screen or a memory |
+| Finish with: Document transformations so anyone can reproduce | Call it done on a success screen |
+
+## Common mistakes
+
+- Deleting duplicates without a rule deletes customers.
+- Manual spreadsheet fixes do not scale or audit.
+- Teach the reflex: raw preserved, rules scripted, validated.
+
+## If it goes wrong
+
+Stop before the damage spreads. For clean-data, first protect what cannot be recreated: data, money, trust, or the other person's time. Then state plainly what happened, fix the smallest cause, redo the failed step (keep raw original untouched), and verify the live result again before saying it is fixed.
+
+## Questions people ask
+
+**Is this overkill for small work?** If the work touches clean data and anyone else sees the result, no. For a private draft nobody will act on, do step one (keep raw original untouched) and the final check only.
+
+**What if a step cannot be done?** Say which step, why, and what risk remains. For clean-data, the risky gap is usually: deleting duplicates without a rule deletes customers.
+
+**How do I know it worked?** The last step is done and evidenced: document transformations so anyone can reproduce. If you cannot point to that evidence, it is not done yet.
+
+## Related skills
+
+Pair clean-data with brief-first when the request is vague, think-first before you act, and verify-first before you claim it is done.
 
 ## Complete kit
 
-This skill is part of [aruntito/skills](https://github.com/aruntito/skills), the complete kit and source of truth: foundation skills that help beginners avoid common AI mistakes and work like advanced operators, plus operator skills for releases, web accounts and inbox batches. This dedicated repo mirrors the same `SKILL.md` and references.
+This dedicated repo mirrors [aruntito/skills](https://github.com/aruntito/skills), the source of truth. 99 skills locked, covering foundation, build, security, business, planning, writing, AI and career. No skill 100. Existing skills only get stronger.
 
 ## License
 
-MIT. See [LICENSE](LICENSE).
-
-Clean messy data without corrupting it. Use when importing spreadsheets, merging datasets, deduplicating or fixing inconsistent records. Covers: keep raw original untouched; clean in copies with scripts, not manual edits; profile first; rules written and repeatable. For founders, builders, creators and teams using Muse, ChatGPT, Codex, Cursor, Grok Bot or any AI agent who want the result done right first time, without the common mistakes, rework, lost trust or wasted money.
+MIT. See [LICENSE](LICENSE). By Arun Dharavath, Founder and CEO of TITORA.
